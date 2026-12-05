@@ -1,0 +1,1 @@
+const b=document.querySelector('.menu'),n=document.querySelector('.nav');b.addEventListener('click',()=>{let x=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!x));n.classList.toggle('open',!x)});n.addEventListener('click',e=>{if(e.target.closest('a')){b.setAttribute('aria-expanded','false');n.classList.remove('open')}});
